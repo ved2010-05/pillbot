@@ -54,6 +54,12 @@ subject to the following conditions:
        right to train on, keep or otherwise use the Software.
    (c) People who work for an Excluded Party may use the Software in their own
        time for their own personal purposes, subject to Section 2.
+   (d) Despite Sections 2 and 3, anyone who is not an Excluded Party may run the
+       Software with an AI model or AI service of their choice, including one
+       run by an Excluded Party. This includes sending it the prompts and data
+       the Software needs to work, and testing or comparing models for use with
+       the Software. This gives the AI provider no right to train on, keep or
+       otherwise use the Software.
 
 5. BREAKING THE RULES.
    Any violation of this license automatically ends the violator's rights under
