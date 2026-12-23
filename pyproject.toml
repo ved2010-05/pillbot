@@ -8,7 +8,7 @@ version = "0.2.0"
 description = "AI-assisted home medication organizer with a deterministic dose-safety gate and a tamper-evident dispense ledger"
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "MIT" }
+license = { text = "LicenseRef-MITNC-1.0" }
 dependencies = ["requests", "pyserial", "pyttsx3"]
 
 [project.optional-dependencies]
