@@ -2,8 +2,8 @@
 
 An AI-assisted **home medication organizer, reminder, and automatic dispenser**.
 
-PillBot stores the medicines you already own — everyday OTC meds (paracetamol,
-ibuprofen, antacid) and meds your doctor has told you to take — reminds you on
+PillBot stores the medicines you already own - everyday OTC meds (paracetamol,
+ibuprofen, antacid) and meds your doctor has told you to take - reminds you on
 schedule, and dispenses them on request. It is **not** a prescriber, a diagnostic
 tool, or a clinician.
 
@@ -11,22 +11,22 @@ tool, or a clinician.
 > and the self-care knowledge base are **unsigned placeholders** that need
 > licensed-clinician sign-off, and the product needs regulatory + legal review
 > before any real deployment. See [COMPLIANCE.md](COMPLIANCE.md). This repo runs
-> fully on a PC with a **simulated** dispenser — no Raspberry Pi / Arduino / servo
+> fully on a PC with a **simulated** dispenser - no Raspberry Pi / Arduino / servo
 > / sensor required.
 
 ## Design principle: *AI proposes, a deterministic system disposes*
 
-The AI is a convenience layer. Every dispense — scheduled, on-request, or
-self-care — passes through deterministic, validated code that holds final
+The AI is a convenience layer. Every dispense - scheduled, on-request, or
+self-care - passes through deterministic, validated code that holds final
 authority and the AI cannot override:
 
-- **Dose-safety gate** (`pillbot.safety`) — medicine-keyed daily limits, minimum
+- **Dose-safety gate** (`pillbot.safety`) - medicine-keyed daily limits, minimum
   interval, and interaction windows. Emits a per-dose **decision certificate**.
-- **Sensor-verified dispensing** (`pillbot.dispenser` + `pillbot.magazines`) — a
+- **Sensor-verified dispensing** (`pillbot.dispenser` + `pillbot.magazines`) - a
   dose is only counted when a sensor confirms exactly one pill physically left.
-- **Tamper-evident ledger** (`pillbot.ledger`) — every decision is hash-chained
+- **Tamper-evident ledger** (`pillbot.ledger`) - every decision is hash-chained
   and idempotent (a replay can't double-dispense).
-- **Curated self-care** (`pillbot.selfcare`) — OTC suggestions for minor symptoms
+- **Curated self-care** (`pillbot.selfcare`) - OTC suggestions for minor symptoms
   come from a validated table with contraindication + red-flag checks; the LLM
   only names the *symptom*, never the medicine.
 
@@ -86,7 +86,7 @@ python -m pytest tests -q
 
 85 tests cover the safety gate, magazines + sensor verification, the ledger
 (chain integrity + idempotency), the clock guard, reminder-time normalization,
-the scheduler, and the self-care recommender — all hardware-free.
+the scheduler, and the self-care recommender - all hardware-free.
 
 > **Note:** the test suite has not yet been migrated into this repository. The
 > 85 tests exist and are being moved across from the original working copy; the
